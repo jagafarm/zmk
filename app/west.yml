@@ -76,8 +76,9 @@ manifest:
       path: modules/lib/gui/lvgl
       remote: zmkfirmware
     - name: zmk-studio-messages
-      url: https://github.com/sekigon-gonnoc/zmk-studio-messages
-      revision: nemu-link
+      # nemu-link settings subsystem (field 6) + custom-studio-protocol (field 100)
+      url: https://github.com/jagafarm/zmk-studio-messages
+      revision: nemu-link+dya
       path: modules/msgs/zmk-studio-messages
   group-filter: [+optional]
   self:
